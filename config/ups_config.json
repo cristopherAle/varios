@@ -1,0 +1,56 @@
+{
+  "ups_devices": [
+    {
+      "id": "FLC",
+      "local": "UPS Florida Center - Pruebas",
+      "ip": "10.95.8.13",
+      "community": "public",
+      "marca": "SOCOMEC",
+      "modelo": "MAS2MC380T",
+      "serie": "P486081001"
+    },
+    {
+      "id": "UPS-LOCAL1-02",
+      "local": "Tienda Centro",
+      "ip": "10.91.111.230",
+      "community": "public",
+      "marca": "APC"
+    },
+    {
+      "id": "UPS-LOCAL2-01",
+      "local": "Sucursal Norte",
+      "ip": "10.88.146.7",
+      "community": "admin",
+      "marca": "SOCOMEC"
+    }, 
+        {
+      "id": "UPS-LOCAL2-02",
+      "local": "Sucursal Norte",
+      "ip": "10.88.146.8",
+      "community": "admin",
+      "marca": "SOCOMEC"
+    }
+  ],
+  "alertas": {
+    "bateria_baja": [50, 40, 30, 20, 10],
+    "carga_alta": 80,
+    "temperatura_alta": 40
+  },
+  "notificaciones": {
+    "email": {
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "sender_email": "tu_email@gmail.com",
+      "sender_password": "tu_contraseña_app",
+      "recipients": ["admin@empresa.com", "soporte@empresa.com"]
+    },
+    "twilio": {
+      "account_sid": "TU_ACCOUNT_SID",
+      "auth_token": "TU_AUTH_TOKEN",
+      "whatsapp_from": "whatsapp:+14155238886",
+      "whatsapp_to": ["whatsapp:+521234567890"],
+      "sms_from": "+1234567890",
+      "sms_to": ["+521234567890"]
+    }
+  }
+}
